@@ -3,7 +3,7 @@ on:
   push:
 jobs:
   hello:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Print greeting
         run: echo "Hello From GitHub Actions"
